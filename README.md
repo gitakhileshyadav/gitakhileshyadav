@@ -1,5 +1,5 @@
 # Hi there 👋 I'm Akhilesh Yadav
-An aspiring Software Engineer<br><br>🌱 I’m currently learning Lang chain, Fast API<br>👯 I’m looking to collaborate on AI/ML Projects<br>💬 Ask me about coding, IoT and automation <br>⚡ Fun fact<br>I love Exploring and Experimenting new Technology
+An aspiring AI Engineer<br><br>🌱 I’m currently learning Lang chain, Fast API<br>👯 I’m looking to collaborate on AI/ML Projects<br>💬 Ask me about coding, IoT and automation <br>⚡ Fun fact<br>I love Exploring and Experimenting new Technology
 
 
 ## 🌐 Socials:
