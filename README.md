@@ -10,7 +10,7 @@
 [![Live Demo](https://img.shields.io/badge/Live_Build-InterviewAI-10B981?style=flat-square&logo=vercel&logoColor=white)](https://ai-interview-agent-eight-chi.vercel.app)
 [![Email](https://img.shields.io/badge/Email-akhileshay805%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:akhileshay805@gmail.com)
 
-> **Status:** Final-Year CSE @ BIT Durg (Alumnus, Sainik School Ambikapur) · Graduating **May 2027**  
+> **Status:** Final-Year CSE @ Bhilai Institute of Technology, Durg · Graduating **May 2027**  
 > **Targeting:** 6-Month Applied AI / Python Backend / AI Solutions Internships (Jan–May 2027) & New Grad Roles
 
 </div>
