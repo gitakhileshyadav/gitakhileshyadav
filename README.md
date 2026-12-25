@@ -1,18 +1,75 @@
-# Hi there 👋 I'm Akhilesh Yadav
-An aspiring AI Engineer<br><br>🌱 I’m currently learning Lang chain, Fast API<br>👯 I’m looking to collaborate on AI/ML Projects<br>💬 Ask me about coding, IoT and automation <br>⚡ Fun fact<br>I love Exploring and Experimenting new Technology
+<div align="center">
 
+# Akhilesh Yadav
+### Applied AI & Backend Systems Engineer · Technical Author (*Towards AI*) · B.Tech CSE '27
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/1akhilesh-yadav/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:akhileshay805@gmail.com) 
+**Designing Autonomous Agentic Workflows, Production RAG Pipelines & Low-Latency FastAPI Services**
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Gunicorn](https://img.shields.io/badge/gunicorn-%298729.svg?style=for-the-badge&logo=gunicorn&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=gitakhileshyadav&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=gitakhileshyadav&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=gitakhileshyadav&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/1akhilesh-yadav)
+[![Medium](https://img.shields.io/badge/Medium_(75%2B_Articles)-000000?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@akhileshyadav805a)
+[![Live Demo](https://img.shields.io/badge/Live_Build-InterviewAI-10B981?style=flat-square&logo=vercel&logoColor=white)](https://ai-interview-agent-eight-chi.vercel.app)
+[![Email](https://img.shields.io/badge/Email-akhileshay805%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:akhileshay805@gmail.com)
+
+> **Status:** Final-Year CSE @ BIT Durg (Alumnus, Sainik School Ambikapur) · Graduating **May 2027**  
+> **Targeting:** 6-Month Applied AI / Python Backend / AI Solutions Internships (Jan–May 2027) & New Grad Roles
+
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=gitakhileshyadav&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## Engineering Focus
+
+I build end-to-end AI systems beyond prompt wrappers—focusing on **deterministic retrieval pipelines, multi-step agent orchestration, stateful backend APIs, and automated evaluation harnesses** that hold up outside `localhost`.
+
+- **Agentic & RAG Architecture:** Multi-query decomposition, concurrent web ingestion, dense vector indexing (`ChromaDB`, `FAISS`), hybrid retrieval patterns, citation-grounded synthesis, and local zero-cost inference (`Ollama`).
+- **Evaluation & Reliability:** Catching silent retrieval regressions, exact-term blind spots, chunk-size traps, and context dilution using **LLM-as-a-Judge** & deterministic eval metrics.
+- **Backend & Infrastructure:** Asynchronous `FastAPI` microservices, stateless `JWT` authentication, server-side LLM API proxying, event-driven workflow automation (`n8n`), `PostgreSQL` / `Turso (SQLite)`, containerized deployments (`Docker`), and CI workflows (`GitHub Actions`).
+
+---
+
+## Featured Systems & Production Builds
+
+| System | Architecture & Engineering Highlights | Core Stack |
+| :--- | :--- | :--- |
+| **[LLM Deep Research Tool](https://github.com/gitakhileshyadav/LLM-Based-Web-Research-System)** | Autonomous multi-hop research agent performing **query decomposition**, concurrent scraping via `SearXNG`, private RAG synthesis via `ChromaDB` + `Ollama`, and **citation-grounded hallucination mitigation** at zero external API cost. Containerized for reproducible deployment. | `Python` · `LangChain` · `Ollama` · `ChromaDB` · `SearXNG` · `Docker` |
+| **[InterviewAI](https://ai-interview-agent-eight-chi.vercel.app)** *(Add Repo Link)* | Production voice-enabled AI evaluation engine supporting Technical, Behavioral & HR rounds (`Junior → Lead`). Engineered with **stateless JWT auth**, **server-side LLM API proxies**, real-time browser speech synthesis/recognition, and persistent session analytics on `Turso`. | `JavaScript` · `Vite` · `Turso (SQLite)` · `Web Speech API` · `Vercel` |
+| **[GenAI Medical Assistant](https://github.com/gitakhileshyadav/AI-medical-Assistant)** | Low-latency multimodal clinical pipeline featuring automated payload validation & image optimization (`Pillow`), structured diagnostic **JSON schema extraction**, and **stateful multi-turn conversational context** powered by `Groq` inference. | `FastAPI` · `Python` · `Groq LLM` · `Pillow` · `REST APIs` |
+| **[DocsSathi](https://github.com/gitakhileshyadav)** *(Update Repo Slug)* | Zero-trust, client-side document processing utility engineered to compress and resize identity documents (Passport, PAN, Aadhaar) to strict KB thresholds **100% locally in-browser** with zero server uploads. | `JavaScript` · `Client-Side Processing` · `Privacy-First` |
+| **Workflow & Automation Systems** *(VerblyAI)* | Engineered event-driven **inventory management automation workflows** via `n8n` and backend data integrations connecting webhook triggers, relational/NoSQL persistence, and automated financial tracking pipelines. | `n8n` · `REST APIs` · `React.js` · `MongoDB` |
+
+---
+
+## Technical Writing & System Teardowns (*Towards AI* · *AI Advance*)
+
+Published **75+ technical articles** breaking down production LLM failure modes, retrieval engineering, and system design trade-offs:
+
+- **[How do you actually know if your RAG system is good?](https://medium.com/@akhileshyadav805a)** *(Dec 2026)* — Building evaluation pipelines, golden datasets, and LLM-as-a-judge scoring to catch silent embedding/retrieval regressions.
+- **[My RAG demo was great. My RAG deployment was not.](https://medium.com/@akhileshyadav805a)** *(Oct 2026)* — Deep dive into exact-term vector search blind spots, context dilution at 500k+ chunks, and chunk-granularity failures.
+- **Full Archive:** **[medium.com/@akhileshyadav805a](https://medium.com/@akhileshyadav805a)**
+
+---
+
+## Achievements, Honors & Industry Credentials
+
+### National Hackathons & Academic Selections
+- **Top 25 Percentile** — *ML Summer Analytics 2026*, **IIT Guwahati** (6-week intensive machine learning & analytics cohort)
+- **Top 5 High-Performing Team** — *National Innovation, Design & Entrepreneurship (IDE) Bootcamp*, **AICTE × Wadhwani Foundation @ IIT Roorkee**
+- **2× National Semi-Finalist** — *Smart India Hackathon (SIH) 2024 & 2025 Hardware Edition* (Directed R&D for ML-integrated IoT Accident Detection & Automated Waste Segregation systems)
+
+### Cloud, AI & Process Mining Certifications
+- **AWS AI & ML Scholars – 2026 Challenge** · *Udacity (2026)*
+- **Oracle Certified Generative AI Professional** · *Oracle University (2025)*
+- **Microsoft Certified: Azure AI Fundamentals (AZ-900)** · *Microsoft Learn (2025)*
+- **Celonis Foundation & Academic Process Mining Fundamentals** · *Celonis Academy (2026)*
+- **Azure Cloud & Generative AI Track** · *Edunet Foundation (2025)*
+
+---
+
+## Technical Stack Matrix
+
+```yaml
+Languages:        Python, JavaScript (ES6+), SQL, C, HTML5, CSS3
+AI & Agentic:     LangChain, Ollama, Google ADK, Groq, RAG Pipelines, Prompt & Eval Engineering
+Backend & Auto:   FastAPI, REST APIs, JWT Auth, Server-Side Proxies, n8n Workflow Orchestration
+Data & Vectors:   PostgreSQL, SQLite / Turso, ChromaDB, FAISS, MongoDB
+Cloud & DevOps:   Docker, GitHub Actions (CI/CD), AWS (AI/ML), Microsoft Azure AI, Vercel, Linux, Git
